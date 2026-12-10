@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "feedsquad",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "description": "Write social posts with FeedSquad and schedule the ones you approve. Skills cover a first post, a weekly plan, campaigns, backlog cleanup, AI tell checks and repurposing.",
   "author": {
     "name": "Herman Foundry Oy",
@@ -80,7 +80,7 @@
             {
               "description": "Ask what brand knowledge is missing and add one fact as a suggestion.",
               "prompt": "What does FeedSquad still need to know about my business? Our customers are independent physiotherapy clinics.",
-              "tools_triggered": "get_brain_gaps, tell_stash",
+              "tools_triggered": "list_brand_knowledge_gaps, submit_business_notes_for_review",
               "expected_behavior": "Lists the missing areas of brand knowledge and stages 'independent physiotherapy clinics' as a pending suggestion. Nothing is saved as a fact until the user approves it in FeedSquad."
             }
           ],
@@ -104,7 +104,7 @@
         "commerce_description": "FeedSquad does not sell products or process payments in ChatGPT. The app shows no plans, prices, upgrade prompts or checkout."
       },
       "publication": {
-        "release_notes": "Version 1.5.2. The ChatGPT app carries no commerce: it shows no plans, prices, tiers or upgrade prompts, links no plans, pricing, billing or checkout page, and does not offer the get_plans tool. When a feature is off for an account, the answer says what is off and what stays as it was, and links an explanation page that carries no plans or prices. The website and support links point at feedsquad.com/mcp/chatgpt. Plan, draft and schedule LinkedIn, X and Threads posts as before: every post is saved as a draft and published only after the user approves it."
+        "release_notes": "Version 1.5.3. The 34 tools in the review catalogue have revised descriptions, and 20 have revised titles. The three brand-memory tools have names that say what they do: submit_business_notes_for_review, propose_brand_facts and list_brand_knowledge_gaps. The ChatGPT app carries no commerce: it shows no plans, prices, tiers or upgrade prompts, links no plans, pricing, billing or checkout page, and does not offer the get_plans tool. When a feature is off for an account, the answer says what is off and what stays as it was, and links an explanation page that carries no plans or prices. The website and support links point at feedsquad.com/mcp/chatgpt. Plan, draft and schedule LinkedIn, X and Threads posts as before: every post is saved as a draft and published only after the user approves it."
       }
     }
   }

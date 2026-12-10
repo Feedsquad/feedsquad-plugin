@@ -1,7 +1,7 @@
 {
   "name": "feedsquad",
   "displayName": "FeedSquad",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "description": "Write social posts with FeedSquad and schedule the ones you approve. Skills cover a first post, a weekly plan, campaigns, backlog cleanup, AI tell checks and repurposing.",
   "author": {
     "name": "Herman Foundry Oy",
@@ -21,7 +21,7 @@
     "brand-voice",
     "ai-tells"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://feedsquad.com/docs/mcp",
   "supportUrl": "https://feedsquad.com/docs/mcp#support",
   "privacyPolicyUrl": "https://feedsquad.com/privacy",
