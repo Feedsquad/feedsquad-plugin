@@ -23,7 +23,17 @@
     "ai-tells"
   ],
   "category": "integrations",
-  "tags": ["social media", "scheduling", "mcp"],
+  "tags": [
+    "social media",
+    "scheduling",
+    "mcp"
+  ],
   "skills": "./skills/",
-  "mcpServers": "./.cursor-plugin/mcp.json"
+  "mcpServers": {
+    "feedsquad": {
+      "type": "http",
+      "url": "https://feedsquad.com/api/mcp",
+      "placement": "server"
+    }
+  }
 }

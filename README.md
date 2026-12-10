@@ -16,7 +16,7 @@ A FeedSquad account. Connect it the first time a skill uses FeedSquad, through t
 | `plugin.json`, `mcp.json` | The same plugin for the ChatGPT plugin directory |
 | `.cursor-plugin/` | The same plugin for the Cursor marketplace, on the server at `https://feedsquad.com/api/mcp` |
 | `skills/` | The six skills |
-| `assets/` | Icons for the ChatGPT and Cursor listings (the Claude icon is `.claude-plugin/icon.png`) |
+| `assets/` | Icons |
 
 ## Support
 
