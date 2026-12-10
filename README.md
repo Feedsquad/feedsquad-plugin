@@ -1,0 +1,20 @@
+# FeedSquad for Claude
+
+FeedSquad keeps your social calendar for LinkedIn, X and Threads, and publishes the posts you approve. This plugin connects Claude to your FeedSquad account and adds six skills: write a first post, plan your week, write a campaign, clear an old draft backlog, check a draft for AI tells, and repurpose a post for another platform.
+
+Everything starts as a draft. Nothing is scheduled or published until you say yes.
+
+## What you need
+
+A FeedSquad account. Connect it the first time a skill uses FeedSquad, through the sign-in screen Claude opens.
+
+## Support
+
+- Email: support@feedsquad.com (include, if you have it, the x-mcp-request-id from the response)
+- Support page: https://feedsquad.com/docs/mcp#support
+- Docs: https://feedsquad.com/docs/mcp
+- Help: https://feedsquad.com/docs/faq
+- Privacy: https://feedsquad.com/privacy
+- Terms: https://feedsquad.com/terms
+
+Made by Herman Foundry Oy, Finland.

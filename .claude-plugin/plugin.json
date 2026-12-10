@@ -1,0 +1,35 @@
+{
+  "name": "feedsquad",
+  "displayName": "FeedSquad",
+  "version": "1.5.3",
+  "description": "Write social posts with FeedSquad and schedule the ones you approve. Skills cover a first post, a weekly plan, campaigns, backlog cleanup, AI tell checks and repurposing.",
+  "author": {
+    "name": "Herman Foundry Oy",
+    "email": "support@feedsquad.com",
+    "url": "https://feedsquad.com"
+  },
+  "homepage": "https://feedsquad.com/mcp",
+  "repository": "https://github.com/Feedsquad/feedsquad-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "linkedin",
+    "x",
+    "threads",
+    "content-calendar",
+    "scheduling",
+    "brand-voice",
+    "ai-tells"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://feedsquad.com/docs/mcp",
+  "supportUrl": "https://feedsquad.com/docs/mcp#support",
+  "privacyPolicyUrl": "https://feedsquad.com/privacy",
+  "termsOfServiceUrl": "https://feedsquad.com/terms",
+  "mcpServers": {
+    "feedsquad": {
+      "type": "http",
+      "url": "https://feedsquad.com/api/mcp/claude"
+    }
+  }
+}
